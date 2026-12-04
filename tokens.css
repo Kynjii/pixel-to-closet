@@ -1,0 +1,17 @@
+:root {
+  --color-paper: #f0e5da;
+  --color-light: #f9efe7;
+  --color-ink: #211a1b;
+  --color-soft-ink: #634c49;
+  --color-rule: #cdb9b0;
+  --color-panel: #2a2022;
+  --color-panel-rule: #70575c;
+  --color-panel-text: #fcf0e7;
+  --color-panel-muted: #e6cdc6;
+  --color-focus: #884653;
+  --font-display: 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, serif;
+  --font-body: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  --wrap: 81rem;
+  --gutter: clamp(1.125rem, 3.65vw, 3.5rem);
+  --radius: 8px;
+}

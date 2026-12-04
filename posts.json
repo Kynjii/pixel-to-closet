@@ -1,0 +1,45 @@
+[
+  {
+    "demo": true,
+    "slug": "schwarzes-midikleid-zwei-looks",
+    "title": "Ein schwarzes Kleid, zwei Looks",
+    "description": "Ein schwarzes Midikleid, einmal schlicht und einmal mit Gürtel und Kette.",
+    "date": "2026-12-03",
+    "category": "Outfits",
+    "image": "schwarzes-midikleid",
+    "outfitDetail": true,
+    "imageAlt": "Detail eines schwarzen Midikleids mit Gürtel, silberner Kette und tätowierten Armen auf einer hellen Steintreppe",
+    "paragraphs": [
+      "Ein ärmelloses schwarzes Midikleid trägt den Look schon allein. Die schlichte Version lässt den ausgestellten Rock und den runden Ausschnitt wirken. Dazu passen flache schwarze Schuhe oder schlichte Ankle Boots.",
+      "Ein schmaler Gürtel verändert die Silhouette. Eine kurze silberne Kette am Gürtel setzt einen zweiten Akzent und lässt sich leicht wieder abnehmen. Der Rest des Outfits kann gleich bleiben."
+    ]
+  },
+  {
+    "demo": true,
+    "slug": "schwarze-spitze-im-alltag",
+    "title": "Schwarze Spitze im Alltag",
+    "description": "Feine Spitze und matte Stoffe für ein schlichtes schwarzes Outfit.",
+    "date": "2026-12-01",
+    "category": "Layering",
+    "image": "schwarze-spitze",
+    "imageAlt": "Schwarzes Oberteil aus floraler Spitze, Tattoos und ein Gamecontroller im Vordergrund",
+    "paragraphs": [
+      "Ein schwarzes Spitzentop über einem schlichten Trägertop bringt Struktur in ein schwarzes Outfit. Ein matter Rock oder eine gerade Hose lässt das Muster der Spitze gut zur Geltung kommen.",
+      "Für kühle Tage passt ein schlichter Cardigan dazu. Mit offenen Ärmeln oder hochgeschobenen Bündchen bleibt die Spitze an den Handgelenken sichtbar."
+    ]
+  },
+  {
+    "demo": true,
+    "slug": "schnuerboots-zum-midirock",
+    "title": "Schnürboots zum Midirock",
+    "description": "Schwarze Schnürboots, strukturierte Strumpfhosen und ein frei fallender Saum.",
+    "date": "2026-11-29",
+    "category": "Schuhe",
+    "image": "schnuerboots",
+    "imageAlt": "Schwarze Schnürboots und dunkle Strumpfhosen auf einem sandfarbenen Steintreppenabsatz",
+    "paragraphs": [
+      "Ein frei fallender Midirock und der feste Schaft schwarzer Schnürboots ergänzen sich. Wenn zwischen Rocksaum und Schaft noch etwas Strumpfhose sichtbar bleibt, lässt sich die Form der Boots gut erkennen.",
+      "Eine feine Rippung oder ein dezentes Muster an der Strumpfhose reicht als Detail. Bei längeren Wegen lohnt es sich, die Boots vorab mit den Socken zu probieren, die du dazu tragen möchtest."
+    ]
+  }
+]
