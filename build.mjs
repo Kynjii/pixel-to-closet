@@ -208,6 +208,7 @@ await Promise.all([
   writeFile(join(output, '.nojekyll'), ''),
   cp(join(root, 'style.css'), join(output, 'style.css')),
   cp(join(root, 'tokens.css'), join(output, 'tokens.css')),
+  cp(join(root, 'fonts'), join(output, 'fonts'), { recursive: true }),
   ...[...assets].map((file) => cp(join(root, 'assets', file), join(output, 'assets', file)))
 ])
 console.log(`Built ${posts.length} ${live ? 'approved' : 'preview'} posts in dist.`)

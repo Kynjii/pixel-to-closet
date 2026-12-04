@@ -1,3 +1,19 @@
+@font-face {
+  font-family: 'Cormorant Garamond';
+  src: url('./fonts/cormorant-garamond-latin.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 500 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Figtree';
+  src: url('./fonts/figtree-latin.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+}
+
 :root {
   --color-paper: #f0e5da;
   --color-light: #f9efe7;
@@ -9,8 +25,8 @@
   --color-panel-text: #fcf0e7;
   --color-panel-muted: #e6cdc6;
   --color-focus: #884653;
-  --font-display: 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, serif;
-  --font-body: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  --font-display: 'Cormorant Garamond', 'Palatino Linotype', Palatino, Georgia, serif;
+  --font-body: 'Figtree', 'Segoe UI', Arial, sans-serif;
   --wrap: 81rem;
   --gutter: clamp(1.125rem, 3.65vw, 3.5rem);
   --radius: 8px;
