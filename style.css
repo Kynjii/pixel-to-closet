@@ -12,7 +12,8 @@ body {
 }
 a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .24em; }
 a:hover { text-decoration-thickness: 2px; }
-:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 5px; }
+::selection { background: var(--color-accent); color: var(--color-ink); }
+:focus-visible { outline: 2px solid var(--color-accent-deep); outline-offset: 5px; }
 h1, h2, h3, p { margin: 0; }
 h1, h2, h3, .wordmark {
   font-family: var(--font-display);
@@ -43,8 +44,15 @@ img { display: block; width: 100%; height: 100%; object-fit: cover; }
   border-bottom: 1px solid var(--color-rule);
 }
 .wordmark { font-size: clamp(1.95rem, 3.8vw, 4rem); font-weight: 600; text-decoration: none; }
-.masthead nav { display: flex; gap: clamp(.85rem, 3vw, 2rem); align-items: center; }
-.masthead nav a, .back-link, .section-heading a { font-size: .9rem; }
+.masthead nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .55rem; align-items: center; }
+.masthead nav a, .back-link, .section-heading a { color: var(--color-accent-deep); font-size: .9rem; }
+.masthead nav a {
+  padding: .6rem .75rem;
+  border: 1px solid var(--color-accent-deep);
+  border-radius: var(--radius-control);
+  text-decoration: none;
+}
+.masthead nav a:hover { background: var(--color-light); text-decoration: underline; }
 .home { padding-block: 1.4rem clamp(3.75rem, 7vw, 7rem); }
 .preview-notice {
   margin-bottom: .85rem;
@@ -59,9 +67,8 @@ img { display: block; width: 100%; height: 100%; object-fit: cover; }
   border-radius: var(--radius);
   overflow: clip;
 }
-.feature-image { min-height: 100%; aspect-ratio: 1.4; background: var(--color-rule); }
+.feature-image { width: 100%; min-height: 100%; aspect-ratio: 1.4; background: var(--color-rule); overflow: clip; }
 .feature-image img { object-position: center 49%; }
-.feature-image { overflow: clip; }
 .outfit-detail { transform: scale(1.7); transform-origin: 60% 66%; }
 .feature-copy {
   display: flex;
@@ -78,18 +85,17 @@ img { display: block; width: 100%; height: 100%; object-fit: cover; }
   justify-content: center;
   min-height: 2.85rem;
   padding: .53rem 1.1rem;
-  border: 1px solid currentColor;
-  border-radius: var(--radius);
-  background: transparent;
-  color: inherit;
+  border: 1px solid var(--color-ink);
+  border-radius: var(--radius-control);
+  background: var(--color-accent);
+  color: var(--color-ink);
   font-size: .94rem;
   text-decoration: none;
 }
-.button:hover { text-decoration: underline; }
+.button:hover { background: var(--color-accent-hover); text-decoration: underline; }
 .button:active { transform: translateY(1px); }
-.feature-copy .button { margin-top: 1.65rem; background: var(--color-panel-text); color: var(--color-panel); border-color: var(--color-panel-text); }
-.feature-copy .button:hover { background: var(--color-panel-muted); }
-.featured :focus-visible { outline-color: var(--color-panel-text); }
+.feature-copy .button { margin-top: 1.65rem; border-color: transparent; }
+.featured :focus-visible { outline-color: var(--color-accent); }
 .post-meta { display: flex; align-items: baseline; flex-wrap: wrap; gap: .3rem 1rem; color: var(--color-soft-ink); font-size: .875rem; }
 .feature-meta { color: var(--color-panel-muted); border-top: 1px solid var(--color-panel-rule); align-self: stretch; margin-top: 2.15rem; padding-top: .65rem; }
 .post-list { margin-top: clamp(2.75rem, 6vw, 5rem); }
@@ -106,7 +112,7 @@ img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .section-heading h2 { font-size: clamp(2.25rem, 4.6vw, 4.35rem); }
 .post-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1.25rem, 3vw, 2.75rem); }
 .post-card a { display: block; text-decoration: none; }
-.post-card a:hover h3 { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .16em; }
+.post-card a:hover h3 { color: var(--color-accent-deep); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .16em; }
 .card-image { aspect-ratio: 1.65; background: var(--color-rule); border-radius: var(--radius); overflow: clip; }
 .card-copy { padding-top: .85rem; }
 .card-copy h3 { font-size: clamp(1.9rem, 3.2vw, 3.1rem); margin-block: .4rem; }

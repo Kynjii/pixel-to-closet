@@ -20,14 +20,17 @@
   --color-ink: #211a1b;
   --color-soft-ink: #634c49;
   --color-rule: #cdb9b0;
-  --color-panel: #2a2022;
-  --color-panel-rule: #70575c;
-  --color-panel-text: #fcf0e7;
-  --color-panel-muted: #e6cdc6;
-  --color-focus: #884653;
+  --color-panel: #231c2b;
+  --color-panel-rule: #65516d;
+  --color-panel-text: #fbeef5;
+  --color-panel-muted: #e0ccdf;
+  --color-accent: #f24497;
+  --color-accent-hover: #ff6aad;
+  --color-accent-deep: #a51157;
   --font-display: 'Cormorant Garamond', 'Palatino Linotype', Palatino, Georgia, serif;
   --font-body: 'Figtree', 'Segoe UI', Arial, sans-serif;
   --wrap: 81rem;
   --gutter: clamp(1.125rem, 3.65vw, 3.5rem);
   --radius: 8px;
+  --radius-control: 5px;
 }
